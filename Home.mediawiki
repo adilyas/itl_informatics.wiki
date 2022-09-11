@@ -1,1 +1,8 @@
-Welcome to the itl_informatics wiki!
+==Уроки 10-1==
+
+{| class="wikitable"
+|-
+! Дата урока !! Тема !! Контест
+|-
+| 12 сентября || Разбор задач на бинпоиск || ITL. 10 grade Binary Search
+|}
