@@ -16,12 +16,19 @@
 '''{Оценка в журнал} = 0.6 * {Оценка за контест} + 0.4 * {Оценка за контрольную}'''
 
 =Программа=
-
-[https://github.com/adilyas/itl_informatics/wiki/7_1 7-1]
-[https://github.com/adilyas/itl_informatics/wiki/7_2 7-2]
-[https://github.com/adilyas/itl_informatics/wiki/8_1 8-1]
-[https://github.com/adilyas/itl_informatics/wiki/9_1 9-1]
-[https://github.com/adilyas/itl_informatics/wiki/9_3 9-3]
-[https://github.com/adilyas/itl_informatics/wiki/10_1 10-1]
+{| class="wikitable"
+|-
+| [https://github.com/adilyas/itl_informatics/wiki/7_1 7-1]
+|-
+| [https://github.com/adilyas/itl_informatics/wiki/7_2 7-2]
+|-
+| [https://github.com/adilyas/itl_informatics/wiki/8_1 8-1]
+|-
+| [https://github.com/adilyas/itl_informatics/wiki/9_1 9-1]
+|-
+| [https://github.com/adilyas/itl_informatics/wiki/9_3 9-3]
+|-
+| [https://github.com/adilyas/itl_informatics/wiki/10_1 10-1]
+|}
 
 =Полезные ссылки=
