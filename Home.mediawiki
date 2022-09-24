@@ -54,14 +54,20 @@
 [https://stepik.org/course/68343/promo Еще один курс по python(часть 2)]
 
 ==C++==
+[https://en.cppreference.com Справочник по C++(eng.)]
+
+[https://ru.cppreference.com/w/ Справочник по C++(rus.)]
+
 [https://stepik.org/course/363/promo Курс по C++]
 
 ==Алгоритмы==
-[https://e-maxx.ru/algo/ Основной сайт по алгоритмам]
+[https://e-maxx.ru/algo/ E-maxx - описание алгоритмов с доказательствами]
 
 [https://neerc.ifmo.ru/wiki/index.php?title=Заглавная_страница Еще один сайт про алгоритмы]
 
 [https://m.youtube.com/c/pavelmavrin Лекции по алгоритмам от Павла Маврина]
+
+[https://sis.khashaev.ru Записи лекций ЛКШ]
 
 ===Лекции Сергея Копелиовича===
 [https://www.youtube.com/playlist?list=PLM-HrPYIzCwH-R6cvUncK9aX-JdjRzuqw Разные алгоритмы]
