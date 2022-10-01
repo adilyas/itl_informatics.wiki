@@ -49,4 +49,6 @@
 | ITL. 9 grade Binary Search || 22 сентября || все до G
 |-
 | ITL. Group 9-1. 02. Linear data structures || 01 октября || все до E
+|-
+| ITL. Group 9-1. 03. Recursion and Brute-force || 09 октября || все до E
 |}
